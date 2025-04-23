@@ -1,0 +1,590 @@
+/* body {
+  font-family: Montserrat, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff0f5;
+  color: #333;
+} */
+
+/* body {
+  background-image: repeating-linear-gradient(
+    to right,
+    #e0f7fa,       
+    #e0f7fa 100px, 
+    #fce4ec 100px,
+    #fce4ec 200px  
+  );
+} */
+
+body {
+  font-family: Montserrat, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(
+    to right,
+    #cceeff,
+    #ffd6e7,
+    #cceeff,
+    #ffd6e7
+  );
+  color: #000000;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 30px;
+  font-weight: 800;
+  color: #111;
+}
+
+h2 {
+  text-align: center;
+  margin: 20px 0;
+  font-weight: 800;
+  font-size: 22px;
+  color: #111;
+}
+
+nav {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #111;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff6347;
+}
+
+.filters {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select {
+  padding: 5px 10px;
+  font-size: 14px;
+  margin: 5px;
+}
+
+.filters input {
+  width: 250px;
+  max-width: 90%;
+}
+
+#recipeList {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  align-items: start;
+}
+
+.recipe-card {
+  border: 1px solid #ddd;
+  padding: 18px;
+  border-radius: 14px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.details img {
+  height: auto;
+  max-width: 100%;
+}
+
+.recipe-card button {
+  margin-right: 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #f788af;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease;
+  word-wrap: break-word;
+  width: auto;
+  min-width: 70px;
+  white-space: normal;
+  text-align: center;
+}
+
+.recipe-card button:hover,
+form#recipeForm button:hover,
+.popup-content button:hover {
+  background-color: #ffc665;
+  color: #111;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.text-block {
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.button-block {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.recipe-card .button-group {
+  display: flex;
+  gap: 5px;
+}
+
+.recipe-card .button-group button {
+  flex: 1;
+}
+
+.details {
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-y: auto;
+  max-height: 300px;
+  scrollbar-width: thin;
+  padding-right: 10px;
+}
+
+.page-header {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.page-header h1 {
+  font-size: 32px;
+  margin: 30px 0 10px;
+}
+
+.page-header nav {
+  margin-top: 10px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+form#recipeForm {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  max-width: 400px;
+  margin: 0 auto 20px auto;
+  font-size: 14px;
+}
+
+form#recipeForm input,
+form#recipeForm textarea {
+  width: 100%;
+  padding: 6px 10px;
+  margin: 6px 0;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+form#recipeForm button {
+  padding: 8px 16px;
+  margin-top: 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ff7f50;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  width: auto;
+}
+
+.popup-content button:hover {
+  background-color: #cdf564;
+}
+
+form#recipeForm button:hover {
+  background-color: #ff6347;
+}
+
+.content-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #ccc;
+  margin: 20px 0;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  width: 80vw;
+  max-width: 1000px;
+  max-height: 95vh;
+  overflow-y: auto;
+}
+
+.popup.show {
+  display: block;
+}
+
+.popup-content img.popup-img {
+  max-width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+  margin-top: 50px;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+}
+
+.popup-content button {
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+
+  background-color: #ffc665;
+  border: none;
+  padding: 10px 20px;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  font-family: "Montserrat", sans-serif;
+  text-transform: uppercase;
+}
+
+.popup-img-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 20px !important;
+}
+
+.favorites-page .recipe-card img {
+  height: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.favorites-page .card-content {
+  padding: 10px;
+}
+
+.favorites-page .text-block {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.favorites-page .recipe-card {
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+.fav-btn {
+  background-color: #cdf564;
+  color: #333;
+}
+
+.fav-btn:hover {
+  background-color: #b6e03e;
+}
+
+.recipe-card .fav-btn {
+  background-color: #cdf564;
+  color: black;
+}
+
+.fav-btn.add {
+  background-color: #cdf564;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.fav-btn.saved {
+  background-color: #ffc665;
+  color: black;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.recipe-card.favorite-recipe {
+  border: 2px solid #ffc665;
+}
+
+.popup-content h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.close-cross {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #010101;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+.close-cross:hover {
+  color: #000;
+}
+
+.filters input[type="text"] {
+  height: 42px;
+  line-height: 1;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-family: Montserrat, sans-serif;
+  background-color: #fff;
+  border: 2px solid #f788af;
+  border-radius: 12px;
+  color: #333;
+  outline: none;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.filters input[type="text"]:hover {
+  background-color: #fde4eb;
+}
+
+.filters input[type="text"]:focus {
+  border-color: #ffc665;
+  background-color: #fff8f1;
+}
+
+.filters select {
+  height: 42px;
+  padding: 10px 16px;
+  font-size: 16px;
+  font-family: Montserrat, sans-serif;
+  background-color: #fff;
+  border: 2px solid #f788af;
+  border-radius: 12px;
+  color: #333;
+  outline: none;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.filters select:hover {
+  background-color: #fde4eb;
+}
+
+.filters select:focus {
+  border-color: #ffc665;
+  background-color: #fff8f1;
+}
+
+.popup-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding-top: 0;
+  padding-right: 20px;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 0 !important;
+}
+
+.popup-img-container {
+  flex: 1 1 300px;
+  max-width: 400px;
+  padding: 10px;
+  border-radius: 12px;
+  background-color: #fffafc;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.05);
+  margin-top: 20px;
+  margin-right: 40px;
+}
+
+.popup-text {
+  flex: 1 1 400px;
+  max-width: 500px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.popup-instructions {
+  margin-top: 20px;
+  padding: 16px 24px 24px 24px;
+  background: #fffafc;
+  border-radius: 14px;
+  box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.04);
+  font-size: 16px;
+  line-height: 1.7;
+  text-align: justify;
+  max-width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.popup-instructions strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.toggle-button {
+  display: block;
+  margin: 30px auto 20px;
+  padding: 10px 24px;
+  background-color: #ff88aa;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-button:hover {
+  background-color: #e86e95;
+}
+
+.popup-content {
+  display: inline-block;
+  max-width: 100%;
+  transform: scale(0.85);
+  transform-origin: top center;
+}
+
+.recipe-card img.thumb {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 1px 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card .button-group {
+  margin-top: 14px;
+}
+
+.recipe-card .edit-btn {
+  background-color: #cdf564;
+  color: rgb(0, 0, 0);
+}
+
+.recipe-card .delete-btn {
+  background-color: #d9534f;
+  color: white;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #fde4eb;
+  color: #333;
+  font-size: 14px;
+  margin-top: 40px;
+  border-top: 1px solid #f5cbd5;
+}
+
+@media (max-width: 1000px) {
+  #recipeList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #recipeList {
+    grid-template-columns: 1fr;
+  }
+}
+
+#myRecipesPage .popup-content img.popup-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 8px;
+  line-height: 2.7;
+}
+
+.popup-content p,
+.popup-content li {
+  line-height: 1.8;
+}

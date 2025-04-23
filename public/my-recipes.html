@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My Recipes – Cook&Taste</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  </head>
+  <body id="myRecipesPage">
+    <header class="page-header">
+      <h1>Cook&Taste</h1>
+      <nav>
+        <a href="index.html">All Recipes</a>
+        <a href="my-recipes.html">My Recipes</a>
+        <a href="favorites.html">My Favorites</a>
+      </nav>
+    </header>
+
+    <hr class="full-line" />
+
+    <main>
+      <div class="content-container">
+        <section class="filters">
+          <input type="text" id="searchInput" placeholder="Search by title" />
+          <select id="categoryFilter">
+            <option value="">All</option>
+            <option value="Main">Main</option>
+            <option value="Salad">Salad</option>
+            <option value="Dessert">Dessert</option>
+            <option value="Appetizer">Appetizer</option>
+            <option value="Side">Side</option>
+          </select>
+        </section>
+
+        <button id="toggleForm" class="toggle-button">
+          Show / Hide Recipe Form
+        </button>
+
+        <form id="recipeForm">
+          <input type="text" id="title" placeholder="Title" required />
+          <input type="text" id="category" placeholder="Category" required />
+          <input type="text" id="cuisine" placeholder="Cuisine" required />
+          <input
+            type="text"
+            id="time"
+            placeholder="Time (e.g. 30 min)"
+            required
+          />
+          <input
+            type="number"
+            id="servings"
+            placeholder="Servings (e.g. 4)"
+            required
+          />
+
+          <label
+            >Upload Image:
+            <input type="file" id="imageFile" accept="image/*" />
+          </label>
+
+          <input
+            type="text"
+            id="image"
+            placeholder="Image URL (e.g. https://...jpg)"
+          />
+
+          <textarea
+            id="ingredients"
+            placeholder="Ingredients (comma separated)"
+            required
+          ></textarea>
+          <textarea
+            id="instructions"
+            placeholder="Instructions"
+            required
+          ></textarea>
+
+          <button type="submit">Add Recipe</button>
+          <button type="button" id="cancelEditBtn" style="display: none">
+            Cancel
+          </button>
+        </form>
+
+        <div id="recipeList"></div>
+
+        <div id="detailsPopup" class="popup">
+          <span class="close-cross" id="popupCloseCross">×</span>
+          <div class="popup-content" id="popupContent"></div>
+        </div>
+      </div>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="my-recipes.js"></script>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Cook&Taste. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

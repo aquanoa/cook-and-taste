@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cook&Taste</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+  </head>
+
+  <body>
+    <header class="page-header">
+      <h1>Cook&Taste</h1>
+
+      <nav>
+        <a href="index.html">All Recipes</a> |
+        <a href="my-recipes.html">My Recipes</a> |
+        <a href="favorites.html">My Favorites</a>
+      </nav>
+
+      <div class="filters">
+        <input type="text" id="searchInput" placeholder="Search by title..." />
+
+        <select id="categoryFilter">
+          <option value="">All</option>
+          <option value="Main">Main</option>
+          <option value="Side">Side</option>
+          <option value="Salad">Salad</option>
+          <option value="Dessert">Dessert</option>
+          <option value="Appetizer">Appetizer</option>
+        </select>
+      </div>
+    </header>
+
+    <hr class="full-line" />
+
+    <div id="recipeList"></div>
+
+    <!-- Popup for recipe view -->
+    <div id="detailsPopup" class="popup">
+      <span class="close-cross" id="popupCloseCross">×</span>
+      <div id="popupContent" class="popup-content"></div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+    <footer class="site-footer">
+      <p>&copy; 2025 Cook&Taste. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

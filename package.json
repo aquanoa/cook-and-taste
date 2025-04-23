@@ -1,0 +1,21 @@
+{
+  "name": "music-tracks-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.1"
+  },
+  "devDependencies": {
+    "stylelint": "^16.18.0",
+    "stylelint-config-standard": "^38.0.0"
+  },
+  "description": ""
+}
